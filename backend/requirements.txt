@@ -1,0 +1,17 @@
+FastAPI>=0.110.0
+uvicorn[standard]
+pydantic>=2.0
+python-multipart
+aiofiles
+structlog
+prometheus-fastapi-instrumentator
+
+opencv-python>=4.9
+mediapipe==0.10.9
+ultralytics
+numpy>=1.26.0
+Pillow
+pytest
+pytest-asyncio
+httpx
+pydantic-settings
